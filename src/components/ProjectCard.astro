@@ -1,0 +1,86 @@
+---
+import { formatMonth } from '../data';
+import type { Project } from '../data/schema';
+import ProjectLinks from './ProjectLinks.astro';
+import TechTags from './TechTags.astro';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+---
+
+<article class="card">
+  {project.image ? (
+    <img
+      src={project.image.src}
+      alt={project.image.alt}
+      width="1200"
+      height="750"
+      loading="lazy"
+      decoding="async"
+    />
+  ) : (
+    <p class="no-image label">Screenshot coming soon</p>
+  )}
+  <div class="body">
+    <p class="label split">Split · {formatMonth(project.date)}</p>
+    <h3>{project.name}</h3>
+    <p>{project.description}</p>
+    <p class="label">Hardest part</p>
+    <p>{project.hardestPart}</p>
+    <TechTags tech={project.tech} />
+    <ProjectLinks project={project} />
+  </div>
+</article>
+
+<style>
+  article {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  img,
+  .no-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    margin: 0;
+    border-bottom: 1px solid var(--color-border);
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .no-image {
+    display: grid;
+    place-content: center;
+  }
+
+  .body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: var(--space-4);
+  }
+
+  .split {
+    margin: 0;
+    color: var(--color-swim);
+  }
+
+  h3 {
+    margin: var(--space-1) 0 var(--space-2);
+    font-family: var(--font-display);
+    font-size: 2rem;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+
+  .body > .label:not(.split) {
+    margin-bottom: 0;
+  }
+</style>

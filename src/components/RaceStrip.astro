@@ -1,12 +1,7 @@
 ---
-import { races } from '../data';
+import { formatMonth, races } from '../data';
 
 const statusLabels = { finished: 'Finished', training: 'In training', certified: 'Certified' };
-const month = new Intl.DateTimeFormat('en-US', {
-  month: 'short',
-  year: 'numeric',
-  timeZone: 'UTC',
-});
 ---
 
 <div class="wrap">
@@ -17,7 +12,7 @@ const month = new Intl.DateTimeFormat('en-US', {
         <p class="label status">
           {race.status === 'training' && <span class="live-dot" />}
           {statusLabels[race.status]}
-          {race.date && ` · ${month.format(new Date(`${race.date}-01`))}`}
+          {race.date && ` · ${formatMonth(race.date)}`}
         </p>
         <h3>{race.name}</h3>
         <p class="details">{race.details}</p>

@@ -1,0 +1,40 @@
+---
+import { projects } from '../data';
+import BuildCard from './BuildCard.astro';
+
+// What's being built comes before what's only planned.
+const building = [
+  ...projects.filter((project) => project.status === 'in-progress'),
+  ...projects.filter((project) => project.status === 'planned'),
+];
+---
+
+<section class="wrap" id="bike" aria-labelledby="bike-title">
+  <p class="label leg">Leg 02 · Bike</p>
+  <h2 id="bike-title">On the bike: building now</h2>
+  <ul>
+    {building.map((project) => (
+      <li>
+        <BuildCard project={project} />
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  section {
+    padding-block: var(--space-6) 0;
+  }
+
+  .leg {
+    color: var(--color-bike);
+  }
+
+  ul {
+    display: grid;
+    gap: var(--space-3);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>
