@@ -1,0 +1,47 @@
+{
+  "experience": [
+    {
+      "title": "Independent AI & Software Engineer",
+      "organization": null,
+      "dates": "[DATES]",
+      "result": "[ONE RESULT]"
+    },
+    {
+      "title": "[ROLE]",
+      "organization": "Google · Widevine",
+      "dates": "[DATES]",
+      "result": "[ONE RESULT]"
+    },
+    {
+      "title": "[ROLE]",
+      "organization": "Amazon Fresh",
+      "dates": "[DATES]",
+      "result": "[ONE RESULT]"
+    }
+  ],
+  "education": [
+    {
+      "program": "Master's in Software Engineering & AI",
+      "school": "WGU"
+    },
+    {
+      "program": "B.S. Biology",
+      "school": "Northwest University"
+    },
+    {
+      "program": "Software engineering training",
+      "school": "Year Up"
+    }
+  ],
+  "skills": {
+    "languages": ["[PROGRAMMING LANGUAGES]"],
+    "ai": ["[AI SKILLS]"],
+    "security": ["[SECURITY SKILLS]"],
+    "spoken": ["Spanish", "English", "Japanese (some)"]
+  },
+  "openTo": {
+    "roles": ["AI Engineer", "Software Engineer", "Forward Deployed"],
+    "locations": ["Seattle", "Remote"]
+  },
+  "pdf": "[RESUME PDF]"
+}

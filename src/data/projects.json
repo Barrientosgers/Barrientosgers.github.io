@@ -1,0 +1,92 @@
+[
+  {
+    "id": "bug-hunt",
+    "name": "Bug Hunt",
+    "status": "shipped",
+    "date": "2026-12",
+    "description": "Daily debugging game for junior developers.",
+    "hardestPart": "A CI mutation check that proves every fix passes and every bug fails before it ships.",
+    "tech": ["TypeScript", "React", "Vite", "Monaco Editor", "Pyodide"],
+    "links": {
+      "demo": "https://barrientosgers.github.io/bug-hunt/",
+      "github": "https://github.com/Barrientosgers/bug-hunt"
+    },
+    "image": null,
+    "phase": null,
+    "totalPhases": null,
+    "featured": true,
+    "category": "game"
+  },
+  {
+    "id": "phishcheck",
+    "name": "PhishCheck",
+    "status": "shipped",
+    "date": "2026-11",
+    "description": "Browser-only phishing email analyzer with explainable scores in English and Spanish.",
+    "hardestPart": "Catching lookalike domains like paypa1.com without flagging real email.",
+    "tech": ["TypeScript", "React", "Vite", "Vitest"],
+    "links": {
+      "demo": "https://barrientosgers.github.io/phishcheck/",
+      "github": "https://github.com/Barrientosgers/phishcheck"
+    },
+    "image": null,
+    "phase": null,
+    "totalPhases": null,
+    "featured": true,
+    "category": "security"
+  },
+  {
+    "id": "isla-nube",
+    "name": "Isla Nube",
+    "status": "in-progress",
+    "date": "[DATE]",
+    "description": "[ISLA NUBE DESCRIPTION]",
+    "hardestPart": "[ISLA NUBE HARDEST PART]",
+    "tech": ["TypeScript", "React", "Vite", "AI agents"],
+    "links": {
+      "demo": "https://barrientosgers.github.io/isla-nube/",
+      "github": "https://github.com/Barrientosgers/isla-nube"
+    },
+    "image": null,
+    "phase": null,
+    "totalPhases": null,
+    "featured": true,
+    "category": "ai-agents"
+  },
+  {
+    "id": "robot-arm-simulator",
+    "name": "Robot arm simulator",
+    "status": "planned",
+    "date": "[DATE]",
+    "description": "[ROBOT ARM DESCRIPTION]",
+    "hardestPart": "[ROBOT ARM HARDEST PART]",
+    "tech": [],
+    "links": {
+      "demo": null,
+      "github": null
+    },
+    "image": null,
+    "phase": null,
+    "totalPhases": null,
+    "featured": false,
+    "category": "robotics"
+  },
+  {
+    "id": "phishcheck-chrome",
+    "name": "PhishCheck for Chrome",
+    "status": "planned",
+    "date": "[DATE]",
+    "description": "[PHISHCHECK FOR CHROME DESCRIPTION]",
+    "hardestPart": "[PHISHCHECK FOR CHROME HARDEST PART]",
+    "tech": [],
+    "links": {
+      "demo": null,
+      "github": null
+    },
+    "image": null,
+    "phase": null,
+    "totalPhases": null,
+    "featured": false,
+    "category": "security"
+  }
+]

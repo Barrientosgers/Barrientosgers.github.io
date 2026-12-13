@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Olympic triathlons",
+    "status": "finished",
+    "details": "[OLYMPIC TRIATHLON DETAILS]"
+  },
+  {
+    "name": "Spartan Beast",
+    "status": "finished",
+    "details": "[SPARTAN BEAST DETAILS]"
+  },
+  {
+    "name": "Full Ironman",
+    "status": "training",
+    "details": "3.8 km swim · 180 km bike · 42.2 km run"
+  },
+  {
+    "name": "Belayer",
+    "status": "certified",
+    "details": "Certified climbing belayer"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "Gerson Barrientos",
+  "tagline": "Swim. Bike. Run. Ship.",
+  "role": "Independent AI & Software Engineer",
+  "location": "Seattle",
+  "intro": "I build AI agents, security tools and games, then train for 140.6 miles of Ironman. Same engine either way: steady pace, long distance, always finish.",
+  "terminal": [
+    {
+      "command": "whoami",
+      "output": "engineer · triathlete · climber · worship leader"
+    },
+    {
+      "command": "status --now",
+      "output": "open_to_work=true · training=ironman"
+    }
+  ],
+  "links": {
+    "email": "[EMAIL]",
+    "linkedin": "[LINKEDIN URL]",
+    "github": "https://github.com/Barrientosgers"
+  }
+}
