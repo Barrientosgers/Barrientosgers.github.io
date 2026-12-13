@@ -3,20 +3,20 @@
     {
       "title": "Independent AI & Software Engineer",
       "organization": null,
-      "dates": "[DATES]",
-      "result": "[ONE RESULT]"
+      "dates": "Jan 2026 – Present",
+      "result": "Built and shipped a booking and scheduling app for my parents' housekeeping business."
     },
     {
-      "title": "[ROLE]",
+      "title": "Software Engineer (Contract)",
       "organization": "Google · Widevine",
-      "dates": "[DATES]",
-      "result": "[ONE RESULT]"
+      "dates": "Feb 2023 – May 2025",
+      "result": "Took 30–40 partners from integration to launch."
     },
     {
-      "title": "[ROLE]",
+      "title": "QA Engineer",
       "organization": "Amazon Fresh",
-      "dates": "[DATES]",
-      "result": "[ONE RESULT]"
+      "dates": "Apr 2022 – Feb 2023",
+      "result": "Wrote test automation that ran in release-blocking pipelines."
     }
   ],
   "education": [
@@ -34,14 +34,14 @@
     }
   ],
   "skills": {
-    "languages": ["[PROGRAMMING LANGUAGES]"],
-    "ai": ["[AI SKILLS]"],
-    "security": ["[SECURITY SKILLS]"],
+    "languages": ["Python", "Java", "TypeScript/JavaScript", "SQL", "Bash", "PowerShell"],
+    "ai": ["LLM applications", "RAG", "Prompt iteration", "Model evaluation", "Vertex AI"],
+    "security": ["IAM/OAuth", "SPF/DKIM/DMARC", "Phishing analysis", "OWASP", "MITRE ATT&CK"],
+    "cloud": ["GCP", "Linux VMs", "Kubernetes", "Render"],
     "spoken": ["Spanish", "English", "Japanese (some)"]
   },
   "openTo": {
     "roles": ["AI Engineer", "Software Engineer", "Forward Deployed"],
     "locations": ["Seattle", "Remote"]
-  },
-  "pdf": "[RESUME PDF]"
+  }
 }

@@ -172,3 +172,6 @@ reviewed and approved the changes.
 - Accessibility linting uses `eslint-plugin-jsx-a11y-x`, because `eslint-plugin-jsx-a11y` doesn't
   support ESLint 10.
 - Commits use the GitHub noreply email.
+- No downloadable résumé for now: the Run section carries the content, and résumés are tailored per
+  application. This replaces the "Download résumé (PDF)" button in the page sections above. To bring
+  it back, add the file under `public/` and set `pdf` in `resume.json`.
