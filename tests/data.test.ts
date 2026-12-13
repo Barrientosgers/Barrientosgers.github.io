@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import projects from '../src/data/projects.json';
 import races from '../src/data/races.json';
+import recovery from '../src/data/recovery.json';
 import resume from '../src/data/resume.json';
 import {
   projectsSchema,
+  recoverySchema,
   racesSchema,
   resumeSchema,
   siteSchema,
@@ -16,6 +18,7 @@ describe('data files match their schemas', () => {
   it.each([
     ['projects.json', projectsSchema, projects],
     ['races.json', racesSchema, races],
+    ['recovery.json', recoverySchema, recovery],
     ['resume.json', resumeSchema, resume],
     ['site.json', siteSchema, site],
     ['strengths.json', strengthsSchema, strengths],
@@ -23,10 +26,11 @@ describe('data files match their schemas', () => {
     expect(() => schema.parse(data)).not.toThrow();
   });
 
-  it('every project image exists in public/', () => {
+  it('every project and recovery image exists in public/', () => {
     // Vite lists the files at test time; only their paths are used.
     const files = Object.keys(import.meta.glob('/public/images/**/*'));
-    for (const { image } of projectsSchema.parse(projects)) {
+    const entries = [...projectsSchema.parse(projects), ...recoverySchema.parse(recovery)];
+    for (const { image } of entries) {
       if (image) expect(files).toContain(`/public${image.src}`);
     }
   });

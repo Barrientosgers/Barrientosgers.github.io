@@ -95,6 +95,17 @@ export const strengthsSchema = z.array(
   }),
 );
 
+export const recoverySchema = z.array(
+  z.strictObject({
+    title: text,
+    text,
+    /** Gives the card a full row and larger words. */
+    featured: z.boolean().optional(),
+    /** Path under public/, or null for a text-only card. */
+    image: z.strictObject({ src: z.string().startsWith('/images/'), alt: text }).nullable(),
+  }),
+);
+
 export type Project = z.infer<typeof projectSchema>;
 export type Race = z.infer<typeof racesSchema>[number];
 export type Resume = z.infer<typeof resumeSchema>;

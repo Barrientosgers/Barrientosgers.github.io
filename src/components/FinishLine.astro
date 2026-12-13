@@ -1,0 +1,66 @@
+---
+import { resume, site } from '../data';
+
+const { email, linkedin, github } = site.links;
+const { roles, locations } = resume.openTo;
+// A button only appears once its address is real, not a placeholder like "[EMAIL]".
+const contacts = [
+  { label: 'Email', href: email.startsWith('[') ? null : `mailto:${email}` },
+  { label: 'LinkedIn', href: linkedin.startsWith('[') ? null : linkedin },
+  { label: 'GitHub', href: github },
+];
+---
+
+<section class="wrap" id="finish" aria-labelledby="finish-title">
+  <p class="label">Finish line</p>
+  <p class="time">
+    Your time on site:{' '}
+    <span role="timer" data-time-on-site>
+      --:--
+    </span>
+  </p>
+  <h2 id="finish-title">You made it to the finish. Let's build something together.</h2>
+  <p>
+    Open to: {roles.join(', ')} · {locations.join(' or ')}
+  </p>
+  <ul>
+    {contacts.map(
+      (contact) =>
+        contact.href && (
+          <li>
+            <a class="button" href={contact.href}>
+              {contact.label}
+            </a>
+          </li>
+        ),
+    )}
+  </ul>
+</section>
+
+<style>
+  section {
+    padding-block: var(--space-6);
+    text-align: center;
+  }
+
+  .time {
+    color: var(--color-text);
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  h2 {
+    max-width: 22ch;
+    margin-inline: auto;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>
