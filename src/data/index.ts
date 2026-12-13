@@ -31,3 +31,8 @@ const monthName = new Intl.DateTimeFormat('en-US', {
 export function formatMonth(date: string): string {
   return date.startsWith('[') ? date : monthName.format(new Date(`${date}-01`));
 }
+
+/** A fact still to be filled in, such as "[DATES]". The page hides these. */
+export function isPlaceholder(value: string): boolean {
+  return value.startsWith('[');
+}
