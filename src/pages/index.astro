@@ -1,4 +1,7 @@
 ---
+import Hero from '../components/Hero.astro';
+import RaceStrip from '../components/RaceStrip.astro';
+import { site } from '../data';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 // Empty sections so the nav links work. Each one is filled in by a later phase.
@@ -11,15 +14,9 @@ const sections = [
 ];
 ---
 
-<BaseLayout
-  title="Gerson Barrientos"
-  description="I build AI agents, security tools and games, then train for 140.6 miles of Ironman."
->
-  <div class="wrap hero">
-    <h1>
-      Swim. Bike. Run. <span>Ship.</span>
-    </h1>
-  </div>
+<BaseLayout title={site.name} description={site.intro}>
+  <Hero />
+  <RaceStrip />
   {sections.map((section) => (
     <section class="wrap" id={section.id} aria-labelledby={`${section.id}-title`}>
       <p class="label">{section.label}</p>
@@ -30,12 +27,7 @@ const sections = [
 </BaseLayout>
 
 <style>
-  .hero,
   section {
     padding-block: var(--space-6);
-  }
-
-  h1 span {
-    color: var(--color-swim);
   }
 </style>

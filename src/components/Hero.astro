@@ -1,0 +1,65 @@
+---
+import { site } from '../data';
+import TelemetryCard from './TelemetryCard.astro';
+
+// The last word of the tagline ("Ship.") gets the swim color.
+const words = site.tagline.split(' ');
+const last = words.pop();
+---
+
+<div class="wrap hero">
+  <div>
+    <p class="label">
+      <span class="live-dot"></span> Live · {site.role} · {site.location}
+    </p>
+    <h1>
+      {words.join(' ')} <span>{last}</span>
+    </h1>
+    <p class="intro">{site.intro}</p>
+    <p class="actions">
+      <a class="button primary" href="#swim">
+        Start the race
+      </a>
+      <a class="button" href="#run">
+        View résumé
+      </a>
+    </p>
+  </div>
+  <TelemetryCard />
+</div>
+
+<style>
+  .hero {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+    padding-block: var(--space-5);
+  }
+
+  @media (min-width: 60rem) {
+    .hero {
+      grid-template-columns: 1.1fr 1fr;
+      padding-block: var(--space-6);
+    }
+  }
+
+  h1 {
+    font-size: clamp(3.25rem, 11vw, 5.5rem);
+  }
+
+  h1 span {
+    color: var(--color-swim);
+  }
+
+  .intro {
+    max-width: 34rem;
+    font-size: 1.125rem;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin: var(--space-4) 0 0;
+  }
+</style>

@@ -1,0 +1,74 @@
+---
+import { races } from '../data';
+
+const statusLabels = { finished: 'Finished', training: 'In training', certified: 'Certified' };
+const month = new Intl.DateTimeFormat('en-US', {
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+---
+
+<div class="wrap">
+  <h2 class="visually-hidden">Races and certifications</h2>
+  <ul>
+    {races.map((race) => (
+      <li class={`card ${race.status}`}>
+        <p class="label status">
+          {race.status === 'training' && <span class="live-dot" />}
+          {statusLabels[race.status]}
+          {race.date && ` · ${month.format(new Date(`${race.date}-01`))}`}
+        </p>
+        <h3>{race.name}</h3>
+        <p class="details">{race.details}</p>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: var(--space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    padding: var(--space-3);
+  }
+
+  /* One race color per status. */
+  .finished {
+    --status-color: var(--color-swim);
+  }
+
+  .training {
+    --status-color: var(--color-bike);
+    --dot-color: var(--color-bike);
+  }
+
+  .certified {
+    --status-color: var(--color-run);
+  }
+
+  .status {
+    margin: 0;
+    color: var(--status-color);
+  }
+
+  h3 {
+    margin: var(--space-1) 0;
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+
+  .details {
+    margin: 0;
+    font-size: 0.875rem;
+  }
+</style>
