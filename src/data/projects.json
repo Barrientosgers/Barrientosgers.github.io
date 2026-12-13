@@ -11,7 +11,10 @@
       "demo": "https://barrientosgers.github.io/bug-hunt/",
       "github": "https://github.com/Barrientosgers/bug-hunt"
     },
-    "image": null,
+    "image": {
+      "src": "/images/bug-hunt.webp",
+      "alt": "Bug Hunt showing a bug ticket, the code editor and test results with 2 of 5 required tests passing"
+    },
     "phase": null,
     "totalPhases": null,
     "featured": true,
@@ -29,7 +32,10 @@
       "demo": "https://barrientosgers.github.io/phishcheck/",
       "github": "https://github.com/Barrientosgers/phishcheck"
     },
-    "image": null,
+    "image": {
+      "src": "/images/phishcheck.webp",
+      "alt": "PhishCheck rating a sample email 100 out of 100, likely phishing, with its red flags listed"
+    },
     "phase": null,
     "totalPhases": null,
     "featured": true,
@@ -40,7 +46,7 @@
     "name": "Isla Nube",
     "status": "in-progress",
     "date": "[DATE]",
-    "description": "[ISLA NUBE DESCRIPTION]",
+    "description": "Six AI villagers on a floating island choose their own tasks, talk to each other and form relationships.",
     "hardestPart": "[ISLA NUBE HARDEST PART]",
     "tech": ["TypeScript", "React", "Vite", "AI agents"],
     "links": {
@@ -48,8 +54,8 @@
       "github": "https://github.com/Barrientosgers/isla-nube"
     },
     "image": null,
-    "phase": null,
-    "totalPhases": null,
+    "phase": 6,
+    "totalPhases": 11,
     "featured": true,
     "category": "ai-agents"
   },

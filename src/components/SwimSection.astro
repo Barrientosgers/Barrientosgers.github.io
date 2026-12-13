@@ -1,0 +1,40 @@
+---
+import { projects } from '../data';
+import ProjectCard from './ProjectCard.astro';
+
+// Newest first.
+const shipped = projects
+  .filter((project) => project.status === 'shipped')
+  .sort((a, b) => b.date.localeCompare(a.date));
+---
+
+<section class="wrap" id="swim" aria-labelledby="swim-title">
+  <p class="label leg">Leg 01 · Swim</p>
+  <h2 id="swim-title">Shipped and out of the water</h2>
+  <ul>
+    {shipped.map((project) => (
+      <li>
+        <ProjectCard project={project} />
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  section {
+    padding-block: var(--space-6) 0;
+  }
+
+  .leg {
+    color: var(--color-swim);
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    gap: var(--space-4);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>
