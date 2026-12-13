@@ -54,7 +54,7 @@
       "github": "https://github.com/Barrientosgers/isla-nube"
     },
     "image": null,
-    "phase": 6,
+    "phase": 8,
     "totalPhases": 11,
     "featured": true,
     "category": "ai-agents"
@@ -64,7 +64,7 @@
     "name": "Robot arm simulator",
     "status": "planned",
     "date": "[DATE]",
-    "description": "[ROBOT ARM DESCRIPTION]",
+    "description": "A simulator for learning how a robot arm works in detail, the step before building a real one with my own software. The goal is mini robots that help immigrant workers protect their lower backs and their health.",
     "hardestPart": "[ROBOT ARM HARDEST PART]",
     "tech": [],
     "links": {
@@ -82,7 +82,7 @@
     "name": "PhishCheck for Chrome",
     "status": "planned",
     "date": "[DATE]",
-    "description": "[PHISHCHECK FOR CHROME DESCRIPTION]",
+    "description": "A Chrome extension for checking a suspicious email whenever you see one. It is for anyone, and mainly for older adults.",
     "hardestPart": "[PHISHCHECK FOR CHROME HARDEST PART]",
     "tech": [],
     "links": {
