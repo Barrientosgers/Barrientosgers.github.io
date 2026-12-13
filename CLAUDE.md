@@ -182,3 +182,4 @@ reviewed and approved the changes.
 - The page hides bracketed placeholders (race details, planned project descriptions). They stay in
   the data files until real facts are supplied.
 - `public/og.png` is a fixed image. Regenerate it if the headline, name or role changes.
+- The "Who I am" wording lives in `recovery.json` and replaces the quote in the page sections above.
