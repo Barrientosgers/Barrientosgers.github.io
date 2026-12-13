@@ -175,3 +175,5 @@ reviewed and approved the changes.
 - No downloadable résumé for now: the Run section carries the content, and résumés are tailored per
   application. This replaces the "Download résumé (PDF)" button in the page sections above. To bring
   it back, add the file under `public/` and set `pdf` in `resume.json`.
+- A "Proof of training" section sits between the race strip and Swim: skill cards that each link to
+  evidence, driven by `src/data/strengths.json`. No skill bars or percentages.

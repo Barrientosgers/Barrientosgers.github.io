@@ -2,13 +2,15 @@
 import projectsJson from './projects.json';
 import racesJson from './races.json';
 import resumeJson from './resume.json';
-import { projectsSchema, racesSchema, resumeSchema, siteSchema } from './schema';
+import { projectsSchema, racesSchema, resumeSchema, siteSchema, strengthsSchema } from './schema';
 import siteJson from './site.json';
+import strengthsJson from './strengths.json';
 
 export const projects = projectsSchema.parse(projectsJson);
 export const races = racesSchema.parse(racesJson);
 export const resume = resumeSchema.parse(resumeJson);
 export const site = siteSchema.parse(siteJson);
+export const strengths = strengthsSchema.parse(strengthsJson);
 
 const monthName = new Intl.DateTimeFormat('en-US', {
   month: 'short',

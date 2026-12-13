@@ -3,6 +3,7 @@ import BikeSection from '../components/BikeSection.astro';
 import Hero from '../components/Hero.astro';
 import RaceStrip from '../components/RaceStrip.astro';
 import RunSection from '../components/RunSection.astro';
+import Strengths from '../components/Strengths.astro';
 import SwimSection from '../components/SwimSection.astro';
 import { site } from '../data';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -17,6 +18,7 @@ const sections = [
 <BaseLayout title={site.name} description={site.intro}>
   <Hero />
   <RaceStrip />
+  <Strengths />
   <SwimSection />
   <BikeSection />
   <RunSection />

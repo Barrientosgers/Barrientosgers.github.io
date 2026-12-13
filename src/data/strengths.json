@@ -1,0 +1,50 @@
+[
+  {
+    "title": "AI agents and LLM apps",
+    "proof": "AI villagers running on a local model (the public demo is rule-based), and live English–Spanish translation in a booking app.",
+    "links": [
+      {
+        "label": "Isla Nube",
+        "url": "https://barrientosgers.github.io/isla-nube/"
+      },
+      {
+        "label": "Housekeeping app code",
+        "url": "https://github.com/Barrientosgers/anyger-housekeeping"
+      }
+    ]
+  },
+  {
+    "title": "Security",
+    "proof": "A phishing analyzer that explains its score, including SPF, DKIM and DMARC results.",
+    "links": [
+      {
+        "label": "PhishCheck",
+        "url": "https://barrientosgers.github.io/phishcheck/"
+      }
+    ]
+  },
+  {
+    "title": "Debugging and testing",
+    "proof": "A CI check that proves every game bug is solvable, and test automation in release-blocking pipelines at Amazon Fresh.",
+    "links": [
+      {
+        "label": "Bug Hunt",
+        "url": "https://barrientosgers.github.io/bug-hunt/"
+      }
+    ]
+  },
+  {
+    "title": "Building for real people",
+    "proof": "A Spanish-first app for non-technical users, and phishing explanations in two languages.",
+    "links": [
+      {
+        "label": "Housekeeping app code",
+        "url": "https://github.com/Barrientosgers/anyger-housekeeping"
+      },
+      {
+        "label": "PhishCheck",
+        "url": "https://barrientosgers.github.io/phishcheck/"
+      }
+    ]
+  }
+]
