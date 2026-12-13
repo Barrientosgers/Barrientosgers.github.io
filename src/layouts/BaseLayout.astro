@@ -1,0 +1,59 @@
+---
+import { Font } from 'astro:assets';
+import Footer from '../components/Footer.astro';
+import Nav from '../components/Nav.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <Font cssVariable="--font-barlow" preload />
+    <Font cssVariable="--font-inter" preload />
+    <Font cssVariable="--font-jetbrains" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      Skip to content
+    </a>
+    <Nav />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
+
+<style>
+  main {
+    flex: 1;
+  }
+
+  /* Off screen until a keyboard user tabs to it. */
+  .skip-link {
+    position: absolute;
+    left: var(--space-3);
+    top: -10rem;
+    z-index: 10;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius);
+    background: var(--color-swim);
+    color: var(--color-on-race);
+    font-family: var(--font-mono);
+  }
+
+  .skip-link:focus {
+    top: var(--space-2);
+  }
+</style>

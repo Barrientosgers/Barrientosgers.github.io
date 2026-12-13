@@ -1,0 +1,124 @@
+---
+const legs = [
+  { href: '#swim', label: '01.swim', race: 'swim' },
+  { href: '#bike', label: '02.bike', race: 'bike' },
+  { href: '#run', label: '03.run', race: 'run' },
+];
+---
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#main" aria-label="gerson, back to top">
+      ~/gerson<span class="cursor">_</span>
+    </a>
+    <ul>
+      {legs.map((leg) => (
+        <li>
+          <a class={`leg ${leg.race}`} href={leg.href}>
+            {leg.label}
+          </a>
+        </li>
+      ))}
+      <li>
+        <a class="finish" href="#finish">
+          finish line
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<style>
+  header {
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-bg);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+  }
+
+  nav,
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  nav {
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-4);
+    padding-block: var(--space-2);
+  }
+
+  ul {
+    gap: var(--space-1) var(--space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* 44px tall links are comfortable to tap. */
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    text-decoration: none;
+  }
+
+  .logo {
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  .cursor {
+    color: var(--color-swim);
+    animation: blink 1.1s steps(1) infinite;
+  }
+
+  .leg:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+
+  .swim {
+    color: var(--color-swim);
+  }
+
+  .bike {
+    color: var(--color-bike);
+  }
+
+  .run {
+    color: var(--color-run);
+  }
+
+  .finish {
+    padding-inline: var(--space-3);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+  }
+
+  .finish:hover {
+    border-color: var(--color-swim);
+  }
+
+  /* Phones: tighter spacing keeps the links and button on one row. */
+  @media (max-width: 30rem) {
+    header {
+      font-size: 0.8125rem;
+    }
+
+    ul {
+      gap: var(--space-2);
+    }
+
+    .finish {
+      padding-inline: var(--space-2);
+    }
+  }
+
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+</style>

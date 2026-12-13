@@ -1,0 +1,31 @@
+/* Design tokens: every color, font and space is defined once, here. */
+:root {
+  --color-bg: #0b0f14;
+  --color-card: #131a22;
+  --color-border: #243040;
+  --color-text: #e8edf2;
+  --color-text-secondary: #b8c3ce;
+  --color-muted: #9aa7b4;
+
+  /* Race colors. Text on top of them uses --color-on-race. */
+  --color-swim: #22d3ee;
+  --color-bike: #a3e635;
+  --color-run: #fb923c;
+  --color-on-race: #0b0f14;
+
+  --font-display: var(--font-barlow);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+
+  --radius: 0.75rem;
+  --page-width: 68rem;
+  --grid-size: 48px;
+  --grid-line: rgb(36 48 64 / 45%);
+}
