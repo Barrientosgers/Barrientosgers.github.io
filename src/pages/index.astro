@@ -1,18 +1,14 @@
 ---
 import BikeSection from '../components/BikeSection.astro';
+import FinishLine from '../components/FinishLine.astro';
 import Hero from '../components/Hero.astro';
 import RaceStrip from '../components/RaceStrip.astro';
+import Recovery from '../components/Recovery.astro';
 import RunSection from '../components/RunSection.astro';
 import Strengths from '../components/Strengths.astro';
 import SwimSection from '../components/SwimSection.astro';
 import { site } from '../data';
 import BaseLayout from '../layouts/BaseLayout.astro';
-
-// Empty sections so the nav links work. Each one is filled in by a later phase.
-const sections = [
-  { id: 'recovery', label: 'Recovery', title: 'The whole me' },
-  { id: 'finish', label: 'Finish line', title: 'You made it to the finish' },
-];
 ---
 
 <BaseLayout title={site.name} description={site.intro}>
@@ -22,17 +18,6 @@ const sections = [
   <SwimSection />
   <BikeSection />
   <RunSection />
-  {sections.map((section) => (
-    <section class="wrap" id={section.id} aria-labelledby={`${section.id}-title`}>
-      <p class="label">{section.label}</p>
-      <h2 id={`${section.id}-title`}>{section.title}</h2>
-      <p>Under construction.</p>
-    </section>
-  ))}
+  <Recovery />
+  <FinishLine />
 </BaseLayout>
-
-<style>
-  section {
-    padding-block: var(--space-6);
-  }
-</style>

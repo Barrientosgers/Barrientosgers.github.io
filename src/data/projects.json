@@ -46,7 +46,7 @@
     "name": "Isla Nube",
     "status": "in-progress",
     "date": "[DATE]",
-    "description": "Six AI villagers on a floating island choose their own tasks, talk to each other and form relationships.",
+    "description": "Six AI villagers on a floating island choose their own tasks, talk to each other and form relationships. The public demo is rule-based; the AI version runs on a local model.",
     "hardestPart": "[ISLA NUBE HARDEST PART]",
     "tech": ["TypeScript", "React", "Vite", "AI agents"],
     "links": {

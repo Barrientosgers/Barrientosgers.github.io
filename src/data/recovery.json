@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Climbing",
+    "text": "Certified belayer.",
+    "image": {
+      "src": "/images/climbing.webp",
+      "alt": "Gerson lead climbing a grey rock face, clipped into a rope"
+    }
+  },
+  {
+    "title": "Worship",
+    "text": "Acoustic guitar, tenor, leading worship.",
+    "image": {
+      "src": "/images/worship.webp",
+      "alt": "Gerson's hand holding a wireless microphone during worship setup"
+    }
+  },
+  {
+    "title": "Who I am",
+    "text": "Gay and Christian, bilingual, and proud of all of it. I build for people who usually get left out.",
+    "image": {
+      "src": "/images/spartan.webp",
+      "alt": "Gerson smiling in a Spartan headband, holding a Beast finisher medal"
+    },
+    "featured": true
+  }
+]
