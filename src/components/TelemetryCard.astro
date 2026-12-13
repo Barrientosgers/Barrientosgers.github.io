@@ -1,0 +1,182 @@
+---
+import { site } from '../data';
+
+// A stylized loop in three equal parts, not drawn to distance scale.
+const legs = [
+  { race: 'swim', label: '3.8 km swim', d: 'M 20.0 90.0 A 160 66 0 0 1 241.5 29.1' },
+  { race: 'bike', label: '180 km bike', d: 'M 241.5 29.1 A 160 66 0 0 1 241.4 150.9' },
+  { race: 'run', label: '42.2 km run', d: 'M 241.4 150.9 A 160 66 0 0 1 20.0 90.0' },
+];
+const loop =
+  'M 20.0 90.0 A 160 66 0 0 1 241.5 29.1 A 160 66 0 0 1 241.4 150.9 A 160 66 0 0 1 20.0 90.0';
+---
+
+<section class="card telemetry" aria-labelledby="telemetry-title">
+  <div class="head">
+    <h2 class="label" id="telemetry-title">
+      Race telemetry · Road to Ironman
+    </h2>
+    <p class="clock">
+      <span class="label">Time on site</span>
+      <span class="time" role="timer" data-time-on-site>
+        --:--
+      </span>
+    </p>
+  </div>
+
+  <svg
+    viewBox="0 0 360 180"
+    role="img"
+    aria-label="Triathlon course loop: swim, then bike, then run"
+  >
+    {legs.map((leg) => (
+      <path class={`course ${leg.race}`} d={leg.d} pathLength="1" />
+    ))}
+    <circle class="athlete moving" r="7">
+      <animateMotion dur="12s" repeatCount="indefinite" path={loop} />
+    </circle>
+    <circle class="athlete still" cx="20.0" cy="90.0" r="7" />
+  </svg>
+
+  <ul class="legend">
+    {legs.map((leg) => (
+      <li class={leg.race}>{leg.label}</li>
+    ))}
+  </ul>
+
+  <div class="terminal">
+    {site.terminal.map((line) => (
+      <p>
+        <span class="prompt">$</span> {line.command} <span class="prompt">→</span> {line.output}
+      </p>
+    ))}
+  </div>
+</section>
+
+<script>
+  import { startClocks } from '../scripts/clock';
+
+  startClocks();
+</script>
+
+<style>
+  .telemetry {
+    padding: var(--space-4);
+  }
+
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  h2,
+  .clock,
+  .terminal p,
+  .legend {
+    margin: 0;
+    font-family: var(--font-mono);
+  }
+
+  h2 {
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  .time {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    margin-block: var(--space-3);
+  }
+
+  .course {
+    fill: none;
+    stroke-width: 4;
+    stroke-dasharray: 1;
+    animation: draw 1s ease-out backwards;
+  }
+
+  .course.swim {
+    stroke: var(--color-swim);
+  }
+
+  .course.bike {
+    stroke: var(--color-bike);
+    animation-delay: 1s;
+  }
+
+  .course.run {
+    stroke: var(--color-run);
+    animation-delay: 2s;
+  }
+
+  .athlete {
+    fill: var(--color-text);
+    stroke: var(--color-bg);
+    stroke-width: 3;
+  }
+
+  .still {
+    display: none;
+  }
+
+  /* CSS can't pause SVG motion, so swap in a dot that doesn't move. */
+  @media (prefers-reduced-motion: reduce) {
+    .moving {
+      display: none;
+    }
+
+    .still {
+      display: inline;
+    }
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-2);
+    padding: 0;
+    list-style: none;
+    font-size: 0.8125rem;
+  }
+
+  .legend .swim {
+    color: var(--color-swim);
+  }
+
+  .legend .bike {
+    color: var(--color-bike);
+  }
+
+  .legend .run {
+    color: var(--color-run);
+  }
+
+  .terminal {
+    margin-top: var(--space-3);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-bg);
+    font-size: 0.8125rem;
+  }
+
+  .prompt {
+    color: var(--color-muted);
+  }
+
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+</style>
