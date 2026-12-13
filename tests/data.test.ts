@@ -2,8 +2,15 @@ import { describe, expect, it } from 'vitest';
 import projects from '../src/data/projects.json';
 import races from '../src/data/races.json';
 import resume from '../src/data/resume.json';
-import { projectsSchema, racesSchema, resumeSchema, siteSchema } from '../src/data/schema';
+import {
+  projectsSchema,
+  racesSchema,
+  resumeSchema,
+  siteSchema,
+  strengthsSchema,
+} from '../src/data/schema';
 import site from '../src/data/site.json';
+import strengths from '../src/data/strengths.json';
 
 describe('data files match their schemas', () => {
   it.each([
@@ -11,6 +18,7 @@ describe('data files match their schemas', () => {
     ['races.json', racesSchema, races],
     ['resume.json', resumeSchema, resume],
     ['site.json', siteSchema, site],
+    ['strengths.json', strengthsSchema, strengths],
   ])('%s', (_name, schema, data) => {
     expect(() => schema.parse(data)).not.toThrow();
   });

@@ -86,7 +86,17 @@ export const siteSchema = z.strictObject({
   }),
 });
 
+export const strengthsSchema = z.array(
+  z.strictObject({
+    title: text,
+    proof: text,
+    /** Where a visitor can check the claim. */
+    links: z.array(z.strictObject({ label: text, url: webUrl })).min(1),
+  }),
+);
+
 export type Project = z.infer<typeof projectSchema>;
 export type Race = z.infer<typeof racesSchema>[number];
 export type Resume = z.infer<typeof resumeSchema>;
 export type Site = z.infer<typeof siteSchema>;
+export type Strength = z.infer<typeof strengthsSchema>[number];
