@@ -1,4 +1,5 @@
 ---
+import { isPlaceholder } from '../data';
 import type { Project } from '../data/schema';
 import ProjectLinks from './ProjectLinks.astro';
 import TechTags from './TechTags.astro';
@@ -20,7 +21,7 @@ const status = project.status === 'in-progress' ? 'In progress' : 'Planned';
     {status}
   </p>
   <h3>{project.name}</h3>
-  <p>{project.description}</p>
+  {!isPlaceholder(project.description) && <p>{project.description}</p>}
 
   <div class="course">
     <span class="label">km 0</span>

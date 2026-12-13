@@ -11,7 +11,7 @@ import { site } from '../data';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title={site.name} description={site.intro}>
+<BaseLayout title={`${site.name} · ${site.role}`} description={site.intro}>
   <Hero />
   <RaceStrip />
   <Strengths />

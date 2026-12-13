@@ -179,3 +179,6 @@ reviewed and approved the changes.
   evidence, driven by `src/data/strengths.json`. No skill bars or percentages.
 - Recovery cards without a photo show text only, with no placeholder. This replaces the labeled
   photo placeholders in the brief for that section.
+- The page hides bracketed placeholders (race details, planned project descriptions). They stay in
+  the data files until real facts are supplied.
+- `public/og.png` is a fixed image. Regenerate it if the headline, name or role changes.

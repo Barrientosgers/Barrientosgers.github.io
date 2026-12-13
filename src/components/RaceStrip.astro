@@ -1,5 +1,5 @@
 ---
-import { formatMonth, races } from '../data';
+import { formatMonth, isPlaceholder, races } from '../data';
 
 const statusLabels = { finished: 'Finished', training: 'In training', certified: 'Certified' };
 ---
@@ -15,7 +15,7 @@ const statusLabels = { finished: 'Finished', training: 'In training', certified:
           {race.date && ` · ${formatMonth(race.date)}`}
         </p>
         <h3>{race.name}</h3>
-        <p class="details">{race.details}</p>
+        {!isPlaceholder(race.details) && <p class="details">{race.details}</p>}
       </li>
     ))}
   </ul>
