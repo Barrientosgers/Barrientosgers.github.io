@@ -1,0 +1,126 @@
+---
+import { resume } from '../data';
+import GearCard from './GearCard.astro';
+---
+
+<section class="wrap" id="run" aria-labelledby="run-title">
+  <p class="label leg">Leg 03 · Run</p>
+  <h2 id="run-title">The miles behind me</h2>
+
+  <div class="columns">
+    <div>
+      {/* Newest first: the order comes from resume.json. */}
+      <ol class="timeline">
+        {resume.experience.map((job) => (
+          <li>
+            <p class="label dates">{job.dates}</p>
+            <h3>{job.title}</h3>
+            {job.organization && <p class="organization">{job.organization}</p>}
+            <p class="result">{job.result}</p>
+          </li>
+        ))}
+      </ol>
+
+      <h3 class="education-title">Education</h3>
+      <ul class="education">
+        {resume.education.map((item) => (
+          <li>
+            <strong>{item.program}</strong>
+            <span>{item.school}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <GearCard />
+  </div>
+</section>
+
+<style>
+  section {
+    padding-block: var(--space-6) 0;
+  }
+
+  .leg {
+    color: var(--color-run);
+  }
+
+  .columns {
+    display: grid;
+    gap: var(--space-5);
+    align-items: start;
+    margin-top: var(--space-4);
+  }
+
+  @media (min-width: 60rem) {
+    .columns {
+      grid-template-columns: 3fr 2fr;
+    }
+  }
+
+  ol,
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .timeline {
+    border-left: 3px solid var(--color-run);
+  }
+
+  .timeline li {
+    position: relative;
+    padding: 0 0 var(--space-4) var(--space-4);
+  }
+
+  .timeline li:last-child {
+    padding-bottom: 0;
+  }
+
+  /* The marker sits on the line. */
+  .timeline li::before {
+    content: '';
+    position: absolute;
+    top: 0.25rem;
+    left: -9px;
+    width: 15px;
+    height: 15px;
+    border: 3px solid var(--color-run);
+    border-radius: 50%;
+    background: var(--color-bg);
+  }
+
+  .timeline p {
+    margin: 0;
+  }
+
+  h3 {
+    margin: var(--space-1) 0;
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    line-height: 1.15;
+    text-transform: uppercase;
+  }
+
+  .organization {
+    color: var(--color-run);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+  }
+
+  .education-title {
+    margin: var(--space-5) 0 var(--space-3);
+  }
+
+  .education li {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: var(--space-3);
+  }
+
+  .education span {
+    color: var(--color-muted);
+    font-size: 0.9375rem;
+  }
+</style>

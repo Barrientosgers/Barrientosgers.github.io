@@ -61,14 +61,15 @@ export const resumeSchema = z.strictObject({
     languages: z.array(text).min(1),
     ai: z.array(text).min(1),
     security: z.array(text).min(1),
+    cloud: z.array(text).min(1),
     spoken: z.array(text).min(1),
   }),
   openTo: z.strictObject({ roles: z.array(text).min(1), locations: z.array(text).min(1) }),
-  /** Path to the résumé under public/. */
+  /** Path to a résumé under public/. Leave it out and no download button is shown. */
   pdf: z
     .string()
     .regex(/^\/.+\.pdf$/)
-    .or(placeholder),
+    .optional(),
 });
 
 export const siteSchema = z.strictObject({

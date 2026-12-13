@@ -24,6 +24,14 @@ describe('data files match their schemas', () => {
   });
 });
 
+describe('the résumé file', () => {
+  it('exists in public/ when resume.json points to one', () => {
+    const { pdf } = resumeSchema.parse(resume);
+    const files = Object.keys(import.meta.glob('/public/*.pdf'));
+    if (pdf) expect(files).toContain(`/public${pdf}`);
+  });
+});
+
 describe('the schemas catch mistakes', () => {
   const [good] = projectsSchema.parse(projects);
 
