@@ -44,7 +44,7 @@
   {
     "id": "isla-nube",
     "name": "Isla Nube",
-    "status": "in-progress",
+    "status": "shipped",
     "date": "[DATE]",
     "description": "Six AI villagers on a floating island choose their own tasks, talk to each other and form relationships. The public demo is rule-based; the AI version runs on a local model.",
     "hardestPart": "[ISLA NUBE HARDEST PART]",
@@ -53,9 +53,12 @@
       "demo": "https://barrientosgers.github.io/isla-nube/",
       "github": "https://github.com/Barrientosgers/isla-nube"
     },
-    "image": null,
-    "phase": 8,
-    "totalPhases": 11,
+    "image": {
+      "src": "/images/isla-nube.webp",
+      "alt": "Isla Nube replay showing six animal villagers on a floating island, with a relationship web of who feels what in the side panel"
+    },
+    "phase": null,
+    "totalPhases": null,
     "featured": true,
     "category": "ai-agents"
   },
