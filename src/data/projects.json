@@ -63,6 +63,24 @@
     "category": "ai-agents"
   },
   {
+    "id": "cyber-war-arena",
+    "name": "Cyber War Arena",
+    "status": "in-progress",
+    "date": "2026-12",
+    "description": "Three AI nations wage a simulated cyber war in your browser. They learn, adapt, ally and betray, and every move teaches a real MITRE ATT&CK technique. Everything is simulated; no real systems are attacked.",
+    "hardestPart": "[CYBER WAR ARENA HARDEST PART]",
+    "tech": ["TypeScript", "Vite"],
+    "links": {
+      "demo": null,
+      "github": null
+    },
+    "image": null,
+    "phase": null,
+    "totalPhases": null,
+    "featured": false,
+    "category": "security"
+  },
+  {
     "id": "robot-arm-simulator",
     "name": "Robot arm simulator",
     "status": "planned",
