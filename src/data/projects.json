@@ -45,9 +45,9 @@
     "id": "isla-nube",
     "name": "Isla Nube",
     "status": "shipped",
-    "date": "[DATE]",
+    "date": "2026-12",
     "description": "Six AI villagers on a floating island choose their own tasks, talk to each other and form relationships. The public demo is rule-based; the AI version runs on a local model.",
-    "hardestPart": "[ISLA NUBE HARDEST PART]",
+    "hardestPart": "Keeping a small AI model from breaking the simulation: it only proposes actions, and the engine checks every one, so nothing the model writes can create resources or change the world.",
     "tech": ["TypeScript", "React", "Vite", "AI agents"],
     "links": {
       "demo": "https://barrientosgers.github.io/isla-nube/",
