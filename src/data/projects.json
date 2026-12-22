@@ -65,19 +65,22 @@
   {
     "id": "cyber-war-arena",
     "name": "Cyber War Arena",
-    "status": "in-progress",
+    "status": "shipped",
     "date": "2026-12",
     "description": "Three AI nations wage a simulated cyber war in your browser. They learn, adapt, ally and betray, and every move teaches a real MITRE ATT&CK technique. Everything is simulated; no real systems are attacked.",
-    "hardestPart": "[CYBER WAR ARENA HARDEST PART]",
-    "tech": ["TypeScript", "Vite"],
+    "hardestPart": "Balancing the war: matches ran over two minutes instead of 35 seconds, and the cause was the design, not a port bug, because defenders learned faster than attackers could break in.",
+    "tech": ["TypeScript", "Canvas", "Vite", "Playwright"],
     "links": {
-      "demo": null,
-      "github": null
+      "demo": "https://barrientosgers.github.io/cyber-war-arena/",
+      "github": "https://github.com/Barrientosgers/cyber-war-arena"
     },
-    "image": null,
+    "image": {
+      "src": "/images/cyber-war-arena.webp",
+      "alt": "Cyber War Arena match showing three AI nations, Aurora, Ember and Nyx, with scores and a Crown Jewels Stolen banner over the network map"
+    },
     "phase": null,
     "totalPhases": null,
-    "featured": false,
+    "featured": true,
     "category": "security"
   },
   {
