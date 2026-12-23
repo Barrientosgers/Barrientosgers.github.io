@@ -84,6 +84,24 @@
     "category": "security"
   },
   {
+    "id": "todocorp-agent-team",
+    "name": "TodoCorp AI Agent Team",
+    "status": "in-progress",
+    "date": "2026-12",
+    "description": "An AI agent team that takes tickets from plan to pull request, plus a benchmark that measures it. TodoCorp is a fictional company created for the benchmark.",
+    "hardestPart": "[TODOCORP HARDEST PART]",
+    "tech": ["Python", "FastAPI", "SQLModel", "Docker"],
+    "links": {
+      "demo": null,
+      "github": null
+    },
+    "image": null,
+    "phase": 3,
+    "totalPhases": 10,
+    "featured": false,
+    "category": "ai-agents"
+  },
+  {
     "id": "robot-arm-simulator",
     "name": "Robot arm simulator",
     "status": "planned",
