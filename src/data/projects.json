@@ -102,6 +102,24 @@
     "category": "ai-agents"
   },
   {
+    "id": "anygers-sermons",
+    "name": "AnyGer's Sermons",
+    "status": "in-progress",
+    "date": "2026-12",
+    "description": "A Spanish-first web app to follow English sermons live on a phone. It is in early development: translations will be automatic and may contain errors.",
+    "hardestPart": "[ANYGERS SERMONS HARDEST PART]",
+    "tech": ["TypeScript", "Vite", "Web Speech API", "Playwright"],
+    "links": {
+      "demo": null,
+      "github": null
+    },
+    "image": null,
+    "phase": 1,
+    "totalPhases": 10,
+    "featured": false,
+    "category": "web-app"
+  },
+  {
     "id": "robot-arm-simulator",
     "name": "Robot arm simulator",
     "status": "planned",
