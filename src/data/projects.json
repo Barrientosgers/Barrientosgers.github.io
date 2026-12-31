@@ -104,19 +104,22 @@
   {
     "id": "anygers-sermons",
     "name": "AnyGer's Sermons",
-    "status": "in-progress",
+    "status": "shipped",
     "date": "2026-12",
-    "description": "A Spanish-first web app to follow English sermons live on a phone. It is in early development: translations will be automatic and may contain errors.",
-    "hardestPart": "[ANYGERS SERMONS HARDEST PART]",
-    "tech": ["TypeScript", "Vite", "Web Speech API", "Playwright"],
+    "description": "A Spanish-first web app to follow English sermons live on a phone. It shows large Spanish subtitles, reads them aloud through headphones and displays quoted Bible verses. Translation is automatic and may contain errors.",
+    "hardestPart": "Keeping the phone listening to the pastor while it speaks Spanish aloud: recognition updates dropped during speech, so I built a catch-up rule and checked by ear that nothing was missed.",
+    "tech": ["TypeScript", "Vite", "Web Speech API", "Cloudflare Workers", "Playwright"],
     "links": {
-      "demo": null,
-      "github": null
+      "demo": "https://barrientosgers.github.io/anygers-sermons/",
+      "github": "https://github.com/Barrientosgers/anygers-sermons"
     },
-    "image": null,
-    "phase": 1,
-    "totalPhases": 10,
-    "featured": false,
+    "image": {
+      "src": "/images/anygers-sermons.webp",
+      "alt": "AnyGer's Sermons on a phone: the Spanish start screen, then large Spanish subtitles with a Juan 3:16 Bible verse card"
+    },
+    "phase": null,
+    "totalPhases": null,
+    "featured": true,
     "category": "web-app"
   },
   {
